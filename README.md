@@ -1,3 +1,7 @@
+<img width="1917" height="901" alt="Grafana Real-Time Telemetry Dashboard" src="https://github.com/user-attachments/assets/6f2bcf68-604e-40a5-8dfa-8683e2782c1a" />
+<img width="1907" height="907" alt="Distributed Tracing (OpenTelemetry + Jaeger)" src="https://github.com/user-attachments/assets/70bf137b-d40b-4d75-a7e5-665b33856a75" />
+<img width="1637" height="541" alt="Automated Gemini AI Root Cause Analysis" src="https://github.com/user-attachments/assets/5bf9bc8c-a24c-498a-895a-b1bb5f7bcc7c" />
+<img width="1621" height="430" alt="Architecture   Live Previews" src="https://github.com/user-attachments/assets/9789e9f4-d785-4071-a812-e51ac2434434" />
 # Intelligent Cloud Monitoring API
 
 A containerized, full-stack cloud observability platform that simulates server telemetry, visualizes live metrics, traces distributed requests, and uses Google Gemini AI for automated Root Cause Analysis (RCA) and self-healing diagnostics.
